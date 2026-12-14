@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lithiumsoundsystem.github.io/sitemap.xml

@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/x-icon" href="/media/favicon.ico">
+<link rel="apple-touch-icon" href="/media/apple-touch-icon.png">
+<link rel="canonical" href="https://lithiumsoundsystem.github.io/">
+<link rel="alternate" hreflang="zh-Hant" href="https://lithiumsoundsystem.github.io/?lang=zh">
+<link rel="alternate" hreflang="en" href="https://lithiumsoundsystem.github.io/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://lithiumsoundsystem.github.io/">
+<meta name="keywords" content="鋰烯惡魔,LITHIUM SOUNDSYSTEM,鋰烯,音響出租,soundsystem,鏡面音響,台灣地下電子音樂,派對音響,LICO 里子,Little Lithium">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lithiumsoundsystem.github.io/">
+<meta property="og:title" content="鋰烯惡魔 LITHIUM SOUNDSYSTEM">
+<meta property="og:description" content="台灣地下電子音樂現場，自己設計、自己做、自己操作的鏡面音響系統。音響出租、聲光演出、訂製鏡面音響雕塑。">
+<meta property="og:image" content="https://lithiumsoundsystem.github.io/media/og_1200x630.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_TW"><meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="LITHIUM SOUNDSYSTEM">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lithiumsoundsystem.github.io/media/og_1200x630.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"LITHIUM SOUNDSYSTEM","alternateName":["鋰烯惡魔","鋰烯"],"url":"https://lithiumsoundsystem.github.io/","logo":"https://lithiumsoundsystem.github.io/media/icon_512.png","founder":{"@type":"Person","name":"LICO 里子"},"email":"lilicoco.studiotw@gmail.com","sameAs":["https://www.instagram.com/lithium.soundsystem/"]}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鋰烯惡魔 LITHIUM SOUNDSYSTEM｜鏡面音響・音響出租｜LICO 里子</title>
+<meta name="description" content="鋰烯惡魔 LITHIUM SOUNDSYSTEM：台灣地下電子音樂現場自己設計、自己做、自己操作的鏡面音響系統。">
+<style>
+:root{--bg:#07080b;--card:#101319;--line:#232833;--ink:#eef2f7;--dim:#98a2b3;--gold:#dcb45c;--blue:#7fb6ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.6}
+body.lock{overflow:hidden}
+a{color:inherit}
+button{font:inherit}
+header{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 0 36px;background:#000}
+.hero{width:100%;background:#000;display:flex;justify-content:center}
+.hero video{display:block;width:min(100%,1280px);max-height:82vh;aspect-ratio:16/9;object-fit:contain;background:#000}
+.hero.p video{aspect-ratio:9/16;width:auto;max-width:100%;max-height:88vh}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sub{color:var(--dim);letter-spacing:.18em;font-size:clamp(13px,2.4vw,16px);margin-top:4px}
+.ig{display:inline-block;margin-top:22px;padding:9px 22px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);text-decoration:none;letter-spacing:.08em;font-size:14px}
+.ig:hover{background:var(--gold);color:#111}
+main{max-width:1240px;margin:0 auto;padding:8px 18px 80px}
+.bar{position:sticky;top:0;z-index:5;display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:14px 0;background:linear-gradient(var(--bg) 70%,transparent)}
+.bar button{background:none;border:1px solid var(--line);color:var(--dim);padding:7px 16px;border-radius:999px;font-size:14px;cursor:pointer}
+.bar button.on{border-color:var(--ink);color:var(--ink)}
+.count{margin-left:auto;color:var(--dim);font-size:13px}
+/* 格線：桌機 3 欄、平板 2 欄、手機 1 欄；每張卡片同尺寸（封面 4:5 ＋固定高度的文字區），精選卡佔 2 欄、高度等於一列 */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;grid-auto-flow:dense}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;padding:0;color:inherit;text-align:left;min-width:0}
+.card:hover{border-color:#3b4354}
+.cover{position:relative;background:#000;aspect-ratio:4/5;overflow:hidden}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.card:hover .cover img{transform:scale(1.03)}
+.cover video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .3s}
+.card.playing .cover video{opacity:1}
+.cover .pm{position:absolute;right:10px;bottom:10px;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.8)}
+.cover .pm::after{content:"";position:absolute;left:55%;top:50%;transform:translate(-50%,-50%);border-left:9px solid #fff;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.card.playing .cover .pm{display:none}
+.card.feat{grid-column:span 2}
+.card.feat .cover{aspect-ratio:auto;flex:1;min-height:0}
+.badge{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.62);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 11px;font-size:12px;color:#fff}
+.info{height:78px;padding:12px 16px;flex:none}
+.info h2{margin:0;font-size:18px;font-weight:600;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:10px;align-items:center;margin-top:4px;color:var(--dim);font-size:13.5px;white-space:nowrap;overflow:hidden}
+.role{border:1px solid var(--blue);color:var(--blue);border-radius:5px;padding:0 8px;font-size:12.5px}
+.role.sl{border-color:var(--gold);color:var(--gold)}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card.feat .cover{aspect-ratio:16/9;flex:none}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.card.feat{grid-column:auto}.card.feat .cover{aspect-ratio:4/5;flex:none}}
+/* 展開頁 */
+#dlg{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.93);display:none;overflow-y:auto}
+#dlg.on{display:block}
+.dbox{max-width:980px;margin:0 auto;padding:18px 18px 40px}
+.dhead{display:flex;align-items:flex-start;gap:14px;margin-bottom:12px}
+.dhead h2{margin:0;font-size:22px;font-weight:600}
+.dhead .meta{margin-top:2px}
+#dx{margin-left:auto;background:none;border:1px solid var(--line);color:#fff;border-radius:50%;width:40px;height:40px;font-size:22px;line-height:1;cursor:pointer;flex:none}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.tabs button{background:none;border:1px solid var(--line);color:var(--dim);border-radius:999px;padding:5px 14px;font-size:13.5px;cursor:pointer}
+.tabs button.on{border-color:var(--gold);color:var(--gold)}
+.stage{position:relative;background:#000;border-radius:10px;overflow:hidden;height:min(68vh,620px);display:flex;align-items:center;justify-content:center}
+.stage video,.stage img{max-width:100%;max-height:100%;display:block}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.6);background:rgba(0,0,0,.55);color:#fff;font-size:24px;line-height:1;cursor:pointer;padding:0 0 3px}
+#dp{left:10px}#dn{right:10px}
+.strip{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:thin;scrollbar-color:#3a4252 transparent}
+.strip button{position:relative;flex:0 0 92px;height:92px;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;background:#000;cursor:pointer;opacity:.75}
+.strip button.on{border-color:var(--ink);opacity:1}
+.strip img{width:100%;height:100%;object-fit:cover;display:block}
+.strip .v::after{content:"";position:absolute;left:50%;top:50%;transform:translate(-35%,-50%);border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;filter:drop-shadow(0 0 4px #000)}
+footer{border-top:1px solid var(--line);text-align:center;color:var(--dim);font-size:13px;padding:30px 18px 44px;letter-spacing:.06em}
+
+/* ================= v9：品牌展示版 ================= */
+:root{--silver:linear-gradient(100deg,#ffffff 0%,#b4bdcc 38%,#f4f7fb 58%,#8c98ad 100%);--thin:"PingFang TC","Microsoft JhengHei UI Light","Microsoft JhengHei Light","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#000}
+.top{position:fixed;left:0;right:0;top:0;z-index:6;height:46px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;background:linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,0));font-size:12.5px;letter-spacing:.24em;transition:background .3s}
+.top{opacity:0;pointer-events:none;transition:opacity .4s,background .3s}
+.top.solid{opacity:1;pointer-events:auto;background:rgba(4,5,7,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.top a{color:#c8d0dc;text-decoration:none}.top a:hover{color:#fff}
+.top .brand{color:#fff;letter-spacing:.34em}
+.top nav{display:flex;gap:26px}
+.bar{top:46px}
+header{position:relative;box-sizing:border-box;min-height:100vh;min-height:100dvh;min-height:100svh;justify-content:center;padding:46px 0 96px}
+.hero video,.hero.p video{max-height:calc(100vh - 150px);max-height:calc(100svh - 150px)}
+.tag{font-family:var(--thin);font-weight:300;max-width:980px;margin:34px auto 0;padding:0 22px;font-size:clamp(19px,3.3vw,34px);line-height:1.7;letter-spacing:.22em;background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag small{display:block;font-size:.46em;letter-spacing:.5em;margin-bottom:14px;-webkit-text-fill-color:#7f8aa0}
+.sub{margin-top:18px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:30px}
+.btn{position:relative;display:inline-block;padding:14px 40px;border-radius:999px;color:#07080b;background:var(--silver);text-decoration:none;font-size:14.5px;letter-spacing:.3em;text-indent:.3em;font-weight:600;box-shadow:0 0 0 1px rgba(255,255,255,.5),0 0 34px rgba(170,200,255,.18);transition:box-shadow .3s,transform .3s}
+.btn:hover{box-shadow:0 0 0 1px #fff,0 0 46px rgba(170,200,255,.42);transform:translateY(-1px)}
+.btn.ghost{background:none;color:#e8edf5;box-shadow:0 0 0 1px rgba(255,255,255,.34)}
+.scrollhint{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);display:block;width:28px;height:64px;opacity:.6}.scrollhint::before{content:"";position:absolute;left:50%;top:0;width:1px;height:54px;background:linear-gradient(transparent,#fff)}.scrollhint::after{content:"";position:absolute;left:50%;top:44px;width:9px;height:9px;border-right:1px solid #fff;border-bottom:1px solid #fff;transform:translateX(-50%) rotate(45deg)}.scrollhint:hover{opacity:1}
+.pan{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:#000;isolation:isolate}
+.pan .bg{position:absolute;inset:-6% 0;z-index:-2;background-size:cover;background-position:center;will-change:transform}
+.pan video.bg{inset:0;width:100%;height:100%;object-fit:cover}
+.pan .shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.62) 42%,rgba(0,0,0,.12) 100%)}
+.pan .shade.r{background:linear-gradient(270deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.66) 42%,rgba(0,0,0,.1) 100%)}
+.pan .shade.c{background:radial-gradient(ellipse at center,rgba(0,0,0,.5),rgba(0,0,0,.88))}
+.pan::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(210,225,255,.38),transparent)}
+.in9{width:100%;max-width:1320px;margin:0 auto;padding:110px 6vw}
+.in9.right{display:flex;justify-content:flex-end}.in9.right > div,.in9 > .col{max-width:560px}
+.en{font-size:12px;letter-spacing:.5em;color:#8fb4e8}
+.h9{font-family:var(--thin);font-weight:200;margin:16px 0 0;font-size:clamp(38px,7.2vw,92px);line-height:1.12;letter-spacing:.2em;background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead9{font-family:var(--thin);font-weight:300;margin:22px 0 0;font-size:clamp(15px,1.9vw,20px);letter-spacing:.14em;color:#b9cdea;line-height:1.8}
+.story{margin-top:34px}
+.story p{font-family:var(--thin);font-weight:300;margin:0 0 14px;font-size:clamp(15px,1.5vw,17.5px);line-height:2.05;letter-spacing:.06em;color:#d8dfe9}
+.pts9{list-style:none;margin:36px 0 0;padding:0}
+.pts9 li{padding:20px 0;border-top:1px solid rgba(255,255,255,.14)}
+.pts9 li:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
+.pts9 b{display:block;font-family:var(--thin);font-weight:400;font-size:clamp(17px,2vw,21px);letter-spacing:.14em;color:#fff}
+.pts9 span{display:block;margin-top:6px;color:#9aa6b8;font-size:14.5px;line-height:1.8;letter-spacing:.04em}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#000;border-bottom:1px solid rgba(255,255,255,.1)}
+.three div{padding:70px 4.5vw;border-left:1px solid rgba(255,255,255,.1)}.three div:first-child{border-left:0}
+.three i{font-style:normal;font-size:12px;letter-spacing:.4em;color:#8fb4e8}
+.three b{display:block;font-family:var(--thin);font-weight:300;font-size:clamp(19px,2.2vw,26px);letter-spacing:.14em;margin:16px 0 12px;line-height:1.6}
+.three span{color:#9aa6b8;font-size:14.5px;line-height:1.9}
+.chars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));min-height:100vh;min-height:100svh;background:#000}
+.chars a,.chars div.c{position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:0 2.2vw 64px;overflow:hidden;border-left:1px solid rgba(255,255,255,.1);isolation:isolate;min-height:560px}
+.chars .c:first-child{border-left:0}
+.chars .c img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(.75) brightness(.72);transition:transform 1.4s cubic-bezier(.2,.7,.2,1),filter .8s}
+.chars .c::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(0,0,0,.25) 0%,rgba(0,0,0,.2) 34%,rgba(0,0,0,.93) 78%)}
+.chars .c:hover img{transform:scale(1.06);filter:saturate(1) brightness(.95)}
+.chars .ch{font-family:var(--thin);font-weight:200;font-size:clamp(84px,11vw,170px);line-height:1;background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent}
+.chars .band{margin:18px 0 12px;color:#8fb4e8;font-size:13.5px;letter-spacing:.2em}
+.chars p{min-height:9.75em;margin:0;color:#cfd6e0;font-size:14.5px;line-height:1.95;letter-spacing:.03em}
+.charshead{background:#000;text-align:center;padding:110px 22px 56px}
+.sys{background:#000;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.sys .pic{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.sys .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.sys .txt{padding:120px 6vw 120px 5vw;align-self:center}
+.rows{margin-top:40px}
+.rows div{display:grid;grid-template-columns:118px 1fr;gap:6px 18px;padding:24px 0;border-top:1px solid rgba(255,255,255,.14)}
+.rows div:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
+.rows b{font-family:var(--thin);font-weight:300;font-size:21px;letter-spacing:.16em}.rows b em{font-style:normal;display:block;font-size:12.5px;color:#8fb4e8;letter-spacing:.3em;margin-top:6px}
+.rows span{color:#c2cad6;font-size:15px;line-height:1.9;align-self:center}
+.svc{background:radial-gradient(ellipse at 50% 0%,#141a26 0%,#000 62%);padding:130px 6vw 130px;text-align:center}
+.price{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:1180px;margin:64px auto 0;text-align:left}
+.price > div{position:relative;border-radius:18px;padding:1px;background:linear-gradient(150deg,rgba(255,255,255,.75),rgba(255,255,255,.08) 34%,rgba(150,180,235,.5) 70%,rgba(255,255,255,.1))}
+.price > div > div{height:100%;border-radius:17px;padding:40px 30px 36px;background:linear-gradient(170deg,#12151c,#050608)}
+.price h3{margin:0;font-family:var(--thin);font-weight:400;font-size:17px;letter-spacing:.3em;color:#c8d0dc}
+.price .amt{font-family:var(--thin);font-weight:200;font-size:clamp(34px,4.4vw,54px);letter-spacing:.04em;margin:26px 0 6px;background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.price .amt small{font-size:.3em;letter-spacing:.2em;-webkit-text-fill-color:#8f9bb0;margin-left:8px}
+.price .amt sup{font-size:.3em;letter-spacing:.2em;-webkit-text-fill-color:#8f9bb0;margin-right:8px;vertical-align:.9em}
+.price p{margin:14px 0 0;color:#aab4c4;font-size:14.5px;line-height:1.9}
+.note9{color:#7f8aa0;font-size:13.5px;letter-spacing:.2em;margin-top:34px}
+.works9{background:#000;text-align:center;padding:120px 22px 26px}
+main{background:#000;max-width:none;padding:8px max(18px,calc((100% - 1240px)/2)) 110px}
+.ct{position:relative;background:#000;text-align:center;padding:150px 22px 130px;overflow:hidden;isolation:isolate}
+.ct::before{content:"";position:absolute;left:50%;top:-30%;width:min(1100px,150vw);height:90%;transform:translateX(-50%);z-index:-1;background:radial-gradient(ellipse at center,rgba(120,160,230,.2),transparent 64%)}
+.ctlist{display:grid;grid-template-columns:1fr 1.1fr 1.3fr 1.9fr;max-width:1180px;margin:70px auto 0;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14)}
+.ctlist > *{padding:34px 12px;border-left:1px solid rgba(255,255,255,.14);text-decoration:none;display:block;transition:background .3s}
+.ctlist > *:first-child{border-left:0}
+.ctlist a:hover{background:rgba(255,255,255,.05)}
+.ctlist i{display:block;font-style:normal;font-size:11.5px;letter-spacing:.4em;color:#8fb4e8}
+.ctlist b{display:block;margin-top:12px;font-family:var(--thin);font-weight:300;font-size:clamp(15px,1.5vw,19px);letter-spacing:.06em;color:#fff;overflow-wrap:anywhere}
+footer{background:#000}
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.rv.d1{transition-delay:.12s}.rv.d2{transition-delay:.24s}.rv.d3{transition-delay:.36s}
+.rv.on{opacity:1;transform:none}
+.norv .rv{opacity:1;transform:none;transition:none}
+@media(max-width:900px){
+  .top nav{gap:15px}.top .brand{display:none}.top{justify-content:center;padding:0 10px;font-size:12px;letter-spacing:.16em}
+  .pan .shade,.pan .shade.r{background:linear-gradient(rgba(0,0,0,.35) 0%,rgba(0,0,0,.6) 38%,rgba(0,0,0,.94) 72%)}
+  .pan{align-items:flex-end}.in9{padding:46vh 26px 76px}.in9.right{justify-content:flex-start}
+  .three{grid-template-columns:1fr}.three div{border-left:0;border-top:1px solid rgba(255,255,255,.1);padding:46px 26px}
+  .chars p{min-height:5.85em}
+  .chars{grid-template-columns:1fr;min-height:0}.chars div.c{min-height:78vh;min-height:78svh;border-left:0;border-top:1px solid rgba(255,255,255,.1);padding:0 26px 54px}
+  .sys{grid-template-columns:1fr}.sys .pic{position:relative;height:62vh}.sys .txt{padding:60px 26px 90px}
+  .rows div{grid-template-columns:96px 1fr}
+  .svc{padding:96px 22px}.price{grid-template-columns:1fr;gap:16px;margin-top:44px}
+  .ctlist{grid-template-columns:1fr 1fr}.ctlist > *:nth-child(3){border-left:0}.ctlist > *:nth-child(n+3){border-top:1px solid rgba(255,255,255,.14)}
+  .ct{padding:110px 18px 96px}.charshead{padding:84px 22px 40px}.works9{padding:90px 22px 18px}
+  .btn{padding:15px 34px}
+}
+@media(max-width:480px){.ctlist{grid-template-columns:1fr}.ctlist > *{border-left:0!important;border-top:1px solid rgba(255,255,255,.14)}.ctlist > *:first-child{border-top:0}.h9{letter-spacing:.14em}.tag{letter-spacing:.14em}}
+
+/* ================= v12：字體 ================= */
+@font-face{font-family:"LS Title";src:url(fonts/title.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"LS Serif";src:url(fonts/serif.woff2) format("woff2");font-weight:100 500;font-display:swap}
+@font-face{font-family:"LS Sans";src:url(fonts/sans.woff2) format("woff2");font-weight:100 500;font-display:swap}
+@font-face{font-family:"LS Sans";src:url(fonts/sans-600.woff2) format("woff2");font-weight:600 900;font-display:swap}
+:root{--title:"LS Title","Noto Serif TC","Songti TC","PMingLiU",serif;--serif:"LS Serif","Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"LS Sans","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;--thin:var(--serif)}
+.price .quote{font-family:var(--sans)}
+body{font-family:var(--sans);font-weight:400;letter-spacing:.02em;line-height:1.8}
+.h9,.chars .ch,.price .amt{font-family:var(--title);font-weight:600}
+.h9{letter-spacing:.16em}
+.lead9,.story p,.three b,.three span,.chars p,.pts9 b,.pts9 span{font-family:var(--serif);font-weight:400}
+.rows b,.rows span,.price h3,.price p,.ctlist b,.top,.btn,.info h2,.note9{font-family:var(--sans)}
+.rows b,.price h3,.ctlist b{font-weight:400}
+.price .amt small,.price .amt sup{font-family:var(--sans)}
+
+/* ================= v13：不放金額、訂製段、中英切換 ================= */
+.top .lang{display:flex;align-items:center;gap:6px;margin-left:22px;color:#6f7a8d;letter-spacing:.08em}
+.top .lang button{background:none;border:0;padding:6px 2px;color:#8f9bb0;cursor:pointer;font-size:12.5px;letter-spacing:.08em}
+.top .lang button.on{color:#fff}
+.top nav{margin-left:auto}
+.quote{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);color:#8fb4e8;font-size:13.5px;letter-spacing:.22em}
+.quote.c{border:0;margin:44px 0 0;padding:0;text-align:center;font-size:15px}
+.price h3{font-size:18px;letter-spacing:.14em;color:#fff;line-height:1.6}
+.btn.big{padding:19px 74px;font-size:17px}
+.note9 a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:3px}.note9 a:hover{color:#fff}
+.cms{background:#000;padding:130px 6vw 130px;text-align:center}
+.who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;max-width:1320px;margin:64px auto 0;text-align:left}
+.who .im{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:14px;background:#0a0c10}
+.who .im img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.85) brightness(.88);transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .6s}
+.who > div:hover .im img{transform:scale(1.05);filter:none}
+.who h3{margin:22px 0 8px;font-family:var(--title);font-weight:600;font-size:clamp(20px,2vw,26px);letter-spacing:.12em;color:#fff}
+.who p{margin:0;font-family:var(--serif);color:#aab4c4;font-size:14.5px;line-height:1.9}
+.rtag{position:absolute;right:10px;top:10px;z-index:1;font-size:10.5px;letter-spacing:.14em;color:#dfe6f0;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.28);border-radius:4px;padding:1px 7px;font-family:var(--sans)}
+.chars .rtag{top:60px}
+.steps{list-style:none;margin:70px auto 0;padding:0;max-width:1180px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14);text-align:left}
+.steps li{padding:30px 22px;border-left:1px solid rgba(255,255,255,.14)}.steps li:first-child{border-left:0}
+.steps i{display:block;font-style:normal;font-size:12px;letter-spacing:.4em;color:#8fb4e8}
+.steps b{display:block;margin-top:12px;font-weight:400;font-size:clamp(16px,1.6vw,19px);letter-spacing:.1em;color:#fff}
+.steps span{display:block;margin-top:6px;color:#9aa6b8;font-size:13.5px;line-height:1.7}
+html[lang=en] .h9{letter-spacing:.03em;line-height:1.14;font-size:clamp(34px,5.6vw,76px)}
+html[lang=en] .lead9{letter-spacing:.03em}html[lang=en] .story p{letter-spacing:.01em;line-height:1.9}
+html[lang=en] .three b,html[lang=en] .pts9 b,html[lang=en] .rows b,html[lang=en] .who h3,html[lang=en] .price h3,html[lang=en] .steps b{letter-spacing:.03em}
+html[lang=en] .chars p{min-height:13.7em;letter-spacing:0}html[lang=en] .chars .band{letter-spacing:.1em}
+html[lang=en] .btn{letter-spacing:.14em;text-indent:.14em}html[lang=en] .quote{letter-spacing:.14em}
+html[lang=en] .rows div{grid-template-columns:128px 1fr}
+@media(max-width:900px){
+  .top{justify-content:space-between}.top nav{margin-left:0;gap:13px}.top .lang{margin-left:8px;gap:3px}
+  html[lang=en] .top{font-size:10.5px;letter-spacing:.03em}html[lang=en] .top nav{gap:9px}
+  .cms{padding:96px 22px}.who{grid-template-columns:1fr 1fr;gap:26px 14px;margin-top:44px}
+  .steps{grid-template-columns:1fr 1fr;margin-top:50px}.steps li:nth-child(3){border-left:0}.steps li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.14)}.steps li{padding:24px 14px}
+  html[lang=en] .chars p{min-height:7.8em}
+  .btn.big{padding:18px 60px}
+}
+@media(max-width:480px){.who{grid-template-columns:1fr}.who .im{aspect-ratio:4/3}html[lang=en] .h9{letter-spacing:.02em}}
+
+/* ================= v14：詢價對話框 ================= */
+#qdlg{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.86);display:none;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:24px 14px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#qdlg.on{display:block}
+.qbox{max-width:560px;margin:0 auto;background:linear-gradient(170deg,#12151c,#06070a);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:26px 26px 24px;font-family:var(--sans)}
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.qhead h2{margin:0;font-family:var(--title);font-weight:600;font-size:28px;letter-spacing:.12em;background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent}
+html[lang=en] .qhead h2{letter-spacing:.03em}
+#qx{background:none;border:1px solid var(--line);color:#fff;border-radius:50%;width:40px;height:40px;font-size:22px;line-height:1;cursor:pointer;flex:none}
+.qlead{margin:10px 0 18px;color:#9aa6b8;font-size:14px;line-height:1.8}
+.qbox label{display:block;margin:0 0 14px}
+.qbox label span{display:block;font-size:12.5px;letter-spacing:.08em;color:#8fb4e8;margin-bottom:6px}
+.qbox input,.qbox select,.qbox textarea{width:100%;background:#0b0d12;border:1px solid rgba(255,255,255,.18);border-radius:10px;color:#eef2f7;font:inherit;font-size:16px;letter-spacing:.02em;padding:11px 12px;outline:none}
+.qbox textarea{resize:vertical;min-height:96px;line-height:1.6}
+.qbox input:focus,.qbox select:focus,.qbox textarea:focus{border-color:#8fb4e8;box-shadow:0 0 0 3px rgba(143,180,232,.18)}
+.qbox .bad{border-color:#ff8a7a}
+.q2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.qmsg{min-height:1.6em;margin:4px 0 10px;font-size:14px;line-height:1.6}.qmsg.ok{color:#8fe0b0}.qmsg.err{color:#ff9d8f}
+.qact{text-align:center}.qact .btn{border:0;cursor:pointer;font-family:var(--sans)}.qact .btn[disabled]{opacity:.5;cursor:default}
+.qnote{margin:14px 0 0;color:#6f7a8d;font-size:12px;line-height:1.7;text-align:center}
+@media(max-width:520px){#qdlg{padding:10px 8px 40vh}.qbox{padding:20px 16px 20px;border-radius:14px}.q2{grid-template-columns:1fr}.qhead h2{font-size:24px}}
+
+/* ================= v15 ================= */
+#qdlg.on{display:flex;align-items:center;justify-content:center}
+#qdlg{padding:0 14px;overflow:hidden}
+.qbox{width:100%;max-height:90vh;max-height:90dvh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-top:0;scrollbar-width:thin;scrollbar-color:#3a4252 transparent}
+.qhead{position:sticky;top:0;z-index:2;margin:0 -26px;padding:20px 26px 12px;background:linear-gradient(#11141b 82%,rgba(17,20,27,0));border-radius:18px 18px 0 0}
+.hlang{position:absolute;right:18px;top:14px;z-index:3;display:flex;align-items:center;gap:6px;color:#5d6676;font-size:12.5px;letter-spacing:.08em;opacity:.75;transition:opacity .3s}
+.hlang:hover{opacity:1}
+.hlang button{background:none;border:0;padding:8px 4px;color:#8f9bb0;cursor:pointer;font-size:12.5px;letter-spacing:.08em;font-family:var(--sans)}
+.hlang button.on{color:#e8edf5}
+@media(max-width:520px){#qdlg{padding:0 8px}.qhead{margin:0 -16px;padding:16px 16px 10px;border-radius:14px 14px 0 0}.hlang{right:12px;top:10px}}
+</style>
+</head>
+<body>
+<div class="top" id="top"><a class="brand" href="#">LITHIUM SOUNDSYSTEM</a><nav aria-label="頁面段落"><a href="#about" data-en="About">關於</a><a href="#system" data-en="System">系統</a><a href="#service" data-en="Service">服務</a><a href="#commission" data-en="Commission">訂製</a><a href="#works" data-en="Works">作品</a><a href="#contact" data-en="Contact">聯絡</a></nav><div class="lang" role="group" aria-label="語言 Language"><button type="button" data-lang="zh">中</button><span>/</span><button type="button" data-lang="en">EN</button></div></div>
+<header>
+  <div class="hero">
+    <video id="hero" muted playsinline preload="auto" aria-label="LITHIUM SOUNDSYSTEM 標誌從煙霧中浮現"></video>
+  </div>
+  <h1 class="sr">LITHIUM SOUNDSYSTEM</h1>
+  <div class="lang hlang" role="group" aria-label="語言 Language"><button type="button" data-lang="zh">中</button><span>/</span><button type="button" data-lang="en">EN</button></div>
+  <a class="scrollhint" href="#about" aria-label="往下看 Scroll down"></a>
+</header>
+<section class="pan" id="about">
+  <div class="bg px" style="background-image:url(media/v9_about.jpg);background-position:62% center"></div><div class="shade"></div>
+  <div class="in9"><div class="col">
+    <div class="en rv">ABOUT</div>
+    <h2 class="h9 rv d1" data-en="Sound you can see">鋰烯惡魔</h2>
+    <p class="lead9 rv d2" data-en="A mirror-clad soundsystem tower for Taiwan&#x27;s underground electronic music. Designed, built and operated by one person.">從電池墳場誕生的惡魔，<br>也是一組自己打造的 soundsystem</p>
+    <div class="story rv d3">
+      <p data-en="In the battery graveyard of the old world, a tangle of dark filaments fed on the waste and grew into a demon.">舊世界的電池墳場「鋰渣荒原」，一團暗色光絲吸收廢料的力量，長成了惡魔。</p>
+      <p data-en="Its core is graphene born in pollution: conductive, tough, stretched into a single film.">它的核心是在污染中誕生的「穢土石墨烯」：導電、強韌、能延展成一層薄膜。</p>
+      <p data-en="Its body is flowing mirror. It becomes whatever it reflects, so it is called the demon of a thousand faces.">它的身體是流動的鏡面，映照什麼就變成什麼，所以叫「千面鏡魔」。</p>
+      <p data-en="It did not come to end the world. It came to reformat it and grow a new ecology.">它不是來毀滅末日，而是把世界「再格式化」，長出全新的生態。</p>
+    </div>
+  </div></div>
+</section>
+<section class="three">
+  <div class="rv"><i>01</i><b data-en="The tower&lt;br&gt;is its body">鋰烯惡魔<br>就是它的身體</b><span data-en="Mirror cabinets and wrapped light lines reflect and rebuild the whole room.">全鏡面的箱體、纏繞的燈條，在派對現場把整個空間映照、重組</span></div>
+  <div class="rv d1"><i>02</i><b data-en="Designed, built and&lt;br&gt;operated by one person">自己設計、自己做、<br>自己操作</b><span data-en="Acoustic simulation, horns and cabinets, woodwork, mirror, lighting code, sound engineering and DJing: all the same person.">聲學模擬、號角箱體、木工、鏡面、燈光程式、音控與 DJ，全部同一個人</span></div>
+  <div class="rv d2"><i>03</i><b data-en="Made for&lt;br&gt;bass music">為低頻音樂<br>而生</b><span data-en="Tuned for bass music, techno and hard trance, in the line of Jamaican and British soundsystem culture.">為 bass music、techno、hard trance 調的系統，延續牙買加、英國的 soundsystem 文化</span></div>
+</section>
+<div class="charshead"><div class="en rv">FOUR WAYS</div><h2 class="h9 rv d1" style="font-size:clamp(30px,5vw,60px)" data-en="Four characters, four sound paths">四個字，四個音路</h2><p class="lead9 rv d2" data-en="Stacked top to bottom into one tower">由上到下，疊成一座塔</p></div>
+<section class="chars">
+  <div class="c rv"><img loading="lazy" src="media/v9_li_v14.jpg" alt="高音號角與機械臂"><div class="ch">鋰</div><div class="band" data-en="High　1.2 kHz and up">高音　1.2 kHz 以上</div><p data-en="鋰 is lithium, the lightest metal. The highs are the lightest, top layer: compression-driver horns on a movable arm, like the demon&#x27;s head, aimed at the crowd.">鋰是最輕的金屬。高音是最輕、放在最高的一層：壓縮驅動器號角裝在可轉的手臂上，像惡魔的頭，對準人群。</p></div>
+  <div class="c rv d1"><img loading="lazy" src="media/v9_xi_v14.jpg" alt="中音號角內部"><div class="ch">烯</div><div class="band" data-en="Mid　250 Hz–1.2 kHz">中音　250 Hz–1.2 kHz</div><p data-en="烯 is the thin film in graphene. The mids carry voices, melody and snare: two 12-inch horns that let the detail through.">烯是一層薄膜。中音是人聲、旋律、軍鼓最清楚的一段：12 吋號角 ×2，把細節透出來。</p></div>
+  <div class="c rv d2"><img loading="lazy" src="media/v9_e_v14.jpg" alt="kick 發光三叉戟（仿真渲染圖）" style="object-position:50% 34%"><span class="rtag">Render</span><div class="ch">惡</div><div class="band" data-en="Kick　90–250 Hz">kick　90–250 Hz</div><p data-en="惡 means fierce. The kick is the hit in the chest: a 15-inch &quot;trident&quot; horn with blade shapes and light-passing acrylic.">惡要兇狠。kick 專打大鼓，打在胸口的那一下：15 吋「三叉戟」號角，刀鋒造型、透光壓克力。</p></div>
+  <div class="c rv d3"><img loading="lazy" src="media/v9_mo_v14.jpg" alt="超低音箱與纏繞的燈條"><div class="ch">魔</div><div class="band" data-en="Sub　30–90 Hz">低音 SUB　30–90 Hz</div><p data-en="魔 is the demon&#x27;s huge body. The sub is the biggest mirror cabinet at the bottom: a 21-inch driver that shakes the room at 30 Hz.">魔是千面鏡魔巨大的身體。SUB 是最底下、最大的鏡面箱：21 吋單體，讓 30 Hz 的低頻震動整個場地。</p></div>
+</section>
+<section class="pan">
+  <div class="bg px" style="background-image:url(media/v9_mirror.jpg)"></div><div class="shade r"></div>
+  <div class="in9 right"><div>
+    <div class="en rv">MIRROR</div>
+    <h2 class="h9 rv d1" style="font-size:clamp(34px,5.6vw,72px)" data-en="Mirror,&lt;br&gt;not a skin">鏡面<br>不是貼皮</h2>
+    <p class="lead9 rv d2" data-en="Designed for mirror from day one">從一開始就為鏡面設計</p>
+    <ul class="pts9 rv d3">
+      <li><b data-en="Mirror inside the horns">鏡面在號角裡面</b><span data-en="The sound exit is a kaleidoscope: look in and it reflects forever. Most speakers have a grille in front; mirror on them is just a shiny black box.">聲音出口本身是萬花筒，往裡看是無限反射；一般音響正面是網罩，貼了也只是亮的黑箱子</span></li>
+      <li><b data-en="Shapes calculated for reflection">造型為反射而算</b><span data-en="Every face is flat or single-curved; the horn angles decide how it reflects.">每一面都是平面或單曲面，號角角度決定反射的樣子</span></li>
+      <li><b data-en="You can copy the material, not the design">可以抄材料，抄不走設計</b><span data-en="One person works out the sound and the light together.">同一個人同時算聲音和算光</span></li>
+    </ul>
+  </div></div>
+</section>
+<section class="pan">
+  <video class="bg" muted loop playsinline preload="none" poster="media/dday_b.jpg" data-bgv="media/dday_b.mp4"></video><div class="shade"></div>
+  <div class="in9"><div class="col">
+    <div class="en rv">SOUND × LIGHT</div>
+    <h2 class="h9 rv d1" style="font-size:clamp(34px,5.6vw,72px)" data-en="Sound and light,&lt;br&gt;one system">聲光一體</h2>
+    <ul class="pts9 rv d2">
+      <li><b data-en="Wrapped light lines">燈條纏繞系統</b><span data-en="Light bounces off the mirror and the whole stack becomes a glowing sculpture.">光打在鏡面上反射，整組變成發光雕塑</span></li>
+      <li><b data-en="TouchDesigner sound-reactive light">TouchDesigner 聲光互動</b><span data-en="Light moves with the music in real time; an auto-run version is possible for exhibitions.">燈光跟著音樂即時變化，可做展期自動播放版</span></li>
+      <li><b data-en="One call">一次搞定</b><span data-en="Sound, mixing, lighting and stage piece in one package.">音響、音控、燈光、舞台裝置一起包</span></li>
+    </ul>
+  </div></div>
+</section>
+<section class="sys" id="system">
+  <div class="pic"><img loading="lazy" src="media/v9_sub_v14.jpg" alt="大鋰烯第一代的超低音鏡面箱"></div>
+  <div class="txt">
+    <div class="en rv">SYSTEM</div>
+    <h2 class="h9 rv d1" style="font-size:clamp(34px,5.6vw,72px)" data-en="System">系統</h2>
+    <p class="lead9 rv d2" data-en="Gen 1, top to bottom">大鋰烯　第一代，由上到下</p>
+    <div class="rows rv d3">
+      <div><b data-en="High&lt;em&gt;鋰&lt;/em&gt;">高音<em>鋰</em></b><span data-en="Compression-driver horns on a movable arm, aimed to suit the venue">壓縮驅動號角，裝在可動機械臂上，依場地調角度</span></div>
+      <div><b data-en="Mid&lt;em&gt;烯&lt;/em&gt;">中音<em>烯</em></b><span data-en="12-inch horns ×2">12 吋號角 ×2</span></div>
+      <div><b data-en="Kick&lt;em&gt;惡 · in build&lt;/em&gt;">kick<em>惡・升級中</em></b><span data-en="15-inch &quot;trident&quot; horn; simulated average about 139 dB over 110–200 Hz">15 吋號角「三叉戟」，模擬 110–200 Hz 平均約 139 dB</span></div>
+      <div><b data-en="Sub&lt;em&gt;魔&lt;/em&gt;">超低音<em>魔</em></b><span data-en="21-inch FaitalPRO 21XL3000 in a folded-horn W bin; the upgrade adds a second, side by side">21 吋 FaitalPRO 21XL3000 折疊號角 W 箱；升級再加一顆，兩箱並排</span></div>
+      <div><b data-en="Processing">處理</b><span data-en="Digital crossover and limiting, set from each unit&#x27;s specs">數位分頻與限幅，依每台設備參數計算上限</span></div>
+    </div>
+  </div>
+</section>
+<section class="svc" id="service">
+  <div class="en rv">SERVICE</div>
+  <h2 class="h9 rv d1" style="font-size:clamp(34px,5.6vw,72px)" data-en="Service">服務</h2>
+  <p class="lead9 rv d2" data-en="Soundsystem hire, run on site by LICO in person">音響出租，現場由 LICO 里子本人操作</p>
+  <div class="price">
+    <div class="rv"><div><h3 data-en="Soundsystem hire + operation">音響出租＋現場操作</h3><p data-en="The full LITHIUM SOUNDSYSTEM stack, with live sound engineering by LICO.">鋰烯惡魔整組系統，現場由 LICO 里子本人音控。</p><div class="quote" data-en="Quoted per project">依內容報價</div></div></div>
+    <div class="rv d1"><div><h3 data-en="Lighting + sound-reactive light">燈光與聲光互動</h3><p data-en="Wrapped light lines and TouchDesigner sound-reactive light, alone or together with the sound.">纏繞燈條、TouchDesigner 聲光互動，可和音響一起搭配。</p><div class="quote" data-en="Quoted per project">依內容報價</div></div></div>
+    <div class="rv d2"><div><h3 data-en="Load-in and load-out">進撤場</h3><p data-en="Transport, setup and strike.">運輸、進場架設與撤場。</p><div class="quote" data-en="Quoted per project">依內容報價</div></div></div>
+  </div>
+  <div class="cta rv"><a class="btn big" href="#quote" data-quote="rental" data-en="Request a quote">詢價</a></div>
+  <p class="note9 rv"><a href="https://ig.me/m/lithium.soundsystem" target="_blank" rel="noopener" data-en="or message @lithium.soundsystem on IG">或 IG 私訊 @lithium.soundsystem</a></p>
+</section>
+<section class="cms" id="commission">
+  <div class="en rv">COMMISSION</div>
+  <h2 class="h9 rv d1" style="font-size:clamp(34px,5.6vw,72px)" data-en="A piece made for your space">訂製</h2>
+  <p class="lead9 rv d2" data-en="A one-off mirror soundsystem sculpture, designed for your home, venue or brand, acoustics included.">為你的空間做一座專屬的鏡面音響雕塑。</p>
+  <div class="who">
+    <div class="rv"><div class="im"><img loading="lazy" src="media/v9_about_v14.jpg" alt="鋰烯惡魔整座塔，棚拍"></div><h3 data-en="Private spaces">私人空間</h3><p data-en="Homes and private party rooms.">豪宅、私人派對空間。</p></div>
+    <div class="rv d1"><div class="im"><img loading="lazy" src="media/v9_mirror_v14.jpg" alt="鏡面號角內部"></div><h3 data-en="Brand spaces">品牌空間</h3><p data-en="A signature piece for flagships, galleries, bars and clubs.">品牌店、藝廊、酒吧、俱樂部的招牌裝置。</p></div>
+    <div class="rv d2"><div class="im"><img loading="lazy" src="media/v13_gen5_v14.jpg" alt="小鋰烯不同編號的造型（渲染圖）"><span class="rtag">Render</span></div><h3 data-en="Collector edition">收藏版</h3><p data-en="Little Lithium Collector edition: a generative Little Lithium, shaped from your name or date, limited and numbered.">小鋰烯生成式「千面鏡魔」，依你的名字或日期生成專屬造型，限量編號。</p></div>
+    <div class="rv d3"><div class="im"><img loading="lazy" src="media/v13_gen2_v14.jpg" alt="第二代整座塔（概念渲染圖）"><span class="rtag">Render</span></div><h3 data-en="Event centrepiece">活動裝置</h3><p data-en="The centre tower for main stages, festivals and shows.">主場、祭典、展演的中心塔。</p></div>
+  </div>
+  <ol class="steps rv">
+    <li><i>01</i><b data-en="Talk">聊需求</b></li>
+    <li><i>02</i><b data-en="Design proposal">設計提案</b><span data-en="Design fee, credited if we proceed">收設計費，成案折抵</span></li>
+    <li><i>03</i><b data-en="Build">製作</b></li>
+    <li><i>04</i><b data-en="Delivery and on-site tuning">交付與現場調音</b></li>
+  </ol>
+  <div class="quote c rv" data-en="Quoted per project">依規模報價</div>
+  <div class="cta rv"><a class="btn" href="#quote" data-quote="commission" data-en="Commission enquiry">洽詢訂製</a><a class="btn ghost" href="https://ig.me/m/lithium.soundsystem" target="_blank" rel="noopener" data-en="Message on IG">IG 私訊</a></div>
+</section>
+<div class="works9" id="works"><div class="en rv">WORKS</div><h2 class="h9 rv d1" style="font-size:clamp(34px,5.6vw,72px)" data-en="Works">作品集</h2><p class="lead9 rv d2" data-en="Sound and light at parties">派對現場的音響與燈光</p></div>
+<main>
+  <div class="bar" id="bar">
+    <button data-f="all" class="on" data-en="All">全部</button>
+    <button data-f="sl" data-en="Sound + Light">音響＋燈光</button>
+    <button data-f="l" data-en="Light">燈光</button>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+<section class="ct" id="contact">
+  <div class="en rv">CONTACT</div>
+  <h2 class="h9 rv d1" data-en="Contact">聯絡</h2>
+  <p class="lead9 rv d2" data-en="Dates, venue, what you need: just ask">檔期、場地、內容，直接來問</p>
+  <div class="cta rv d3"><a class="btn" href="#quote" data-quote="rental" data-en="Request a quote">詢價</a><a class="btn ghost" href="https://ig.me/m/lithium.soundsystem" target="_blank" rel="noopener" data-en="Message on IG">IG 私訊</a></div>
+  <div class="ctlist rv">
+    <div><i data-en="CONTACT">聯絡人</i><b data-en="LICO">LICO 里子</b></div>
+    <a href="tel:+886963243166"><i data-en="PHONE">電話</i><b data-en="+886-963-243-166">0963-243-166</b></a>
+    <a href="https://www.instagram.com/lithium.soundsystem/" target="_blank" rel="noopener"><i>INSTAGRAM</i><b>@lithium.soundsystem</b></a>
+    <a href="#quote" data-quote="other"><i>EMAIL</i><b>lilicoco.studiotw@gmail.com</b></a>
+  </div>
+</section>
+<footer>LITHIUM SOUNDSYSTEM　·　<span data-en="LICO">LICO 里子</span>　·　<a href="https://www.instagram.com/lithium.soundsystem/" target="_blank" rel="noopener">@lithium.soundsystem</a></footer>
+<div id="qdlg" role="dialog" aria-modal="true" aria-labelledby="qtitle">
+  <form class="qbox" id="qform" novalidate>
+    <div class="qhead"><h2 id="qtitle" data-en="Request a quote">詢價</h2><button type="button" id="qx" aria-label="關閉 Close">×</button></div>
+    <p class="qlead" data-en="Tell me what you have in mind. I quote after I know the details.">告訴我你想做什麼，我看過內容再報價。</p>
+    <label><span data-en="Name">姓名</span><input name="name" autocomplete="name" maxlength="80"></label>
+    <label><span data-en="How to reach you (email, phone or IG) *">聯絡方式（Email／電話／IG 擇一）＊</span><input name="contact" required maxlength="120" autocomplete="email"></label>
+    <label><span data-en="Type">類型</span><select name="type"><option value="rental" data-zh-v="出租演出" data-en-v="Hire for a show" data-en="Hire for a show">出租演出</option><option value="light" data-zh-v="燈光" data-en-v="Lighting" data-en="Lighting">燈光</option><option value="commission" data-zh-v="訂製" data-en-v="Commission" data-en="Commission">訂製</option><option value="sponsor" data-zh-v="贊助合作" data-en-v="Sponsorship / partnership" data-en="Sponsorship / partnership">贊助合作</option><option value="other" data-zh-v="其他" data-en-v="Other" data-en="Other">其他</option></select></label>
+    <div class="q2"><label><span data-en="Date">日期</span><input name="date" maxlength="60"></label><label><span data-en="Location">地點</span><input name="place" maxlength="120"></label></div>
+    <label><span data-en="Crowd size">人數規模</span><input name="size" maxlength="60"></label>
+    <label><span data-en="What would you like to ask?">想問的內容</span><textarea name="msg" rows="4" maxlength="3000"></textarea></label>
+    <p class="qmsg" id="qmsg" role="status" aria-live="polite"></p>
+    <div class="qact"><button type="submit" class="btn" id="qsend"></button></div>
+    <p class="qnote" id="qnote"></p>
+  </form>
+</div>
+<div id="dlg" role="dialog" aria-modal="true">
+  <div class="dbox">
+    <div class="dhead"><div><h2 id="dt"></h2><div class="meta"><span id="dd"></span><span class="role" id="dr"></span></div></div><button id="dx" aria-label="關閉">×</button></div>
+    <div class="tabs" id="tabs"></div>
+    <div class="stage" id="stage"><button class="nav" id="dp" aria-label="上一個">‹</button><button class="nav" id="dn" aria-label="下一個">›</button></div>
+    <div class="strip" id="strip"></div>
+  </div>
+</div>
+<script>
+// 資料都在這裡。由新到舊排。
+// 每場：name 名稱、date 卡片上的年月、role（sl＝音響＋燈光、l＝燈光）、cover 封面圖（media/ 裡的檔名，不含 .jpg）、cv 封面會動的短片（不含 .mp4；滑鼠移上去或滑到畫面中間才載入播放）、feat:true＝精選大卡（佔 2 欄）、
+// parts＝內容分段（一般只有一段；系列卡一屆一段）：label 分頁名、date 這一屆的日期、clips 短片檔名（不含 .mp4）、ph＝[照片檔名開頭, [編號…]]。
+const P = (a, b) => Array.from({length: b - a + 1}, (_, i) => a + i);
+const EVENTS = [
+  {name:'亞冥', date:'2026.11', role:'sl', cover:'yaming_v23', cv:'yaming_v23', parts:[{clips:['yaming_v23','yaming_v22','yaming_v15','yaming_v04','yaming_v09','yaming_v16','yaming_v18','yaming_v21','yaming_v08','yaming_v17'], ph:['yaming', P(1,4)]}]},
+  {name:'D-DAY', date:'2026.08', role:'sl', cover:'dday_b', cv:'dday_b', feat:true, parts:[{clips:['dday_b','dday_c','dday_d','dday'], ph:['dday', [2,3,4,5,6,7,8,10,11,12,14,15,16,17,19,20]]}]},
+  {name:'鋰亞咪｜咪咪的生日趴', date:'2026.06', role:'sl', cover:'liyami_v03', cv:'liyami_v03', parts:[{clips:['liyami_v03','liyami_v02','liyami_v05','liyami_v04','liyami_v01'], ph:['', []]}]},
+  {name:'BRKFST LAUNCH｜南港暈洞中心', date:'2026.04', role:'sl', cover:'brkfst_v02', cv:'brkfst_v02', parts:[{clips:['brkfst_v02','brkfst_v07','brkfst_v08','brkfst_v09','brkfst_v06','brkfst_v03'], ph:['brkfst', P(1,3)]}]},
+  {name:'Urban Legend 2.0', date:'2026.02', role:'sl', cover:'urban_v18', cv:'urban_v18', parts:[{clips:['urban_v18','urban_v33','urban_v32','urban_v26','urban_v14','urban_v11','urban_v19','urban_v20','urban_v05','urban_v08','urban_v12','urban_v25'], ph:['urban', P(1,3)]}]},
+  {name:'渡界', date:'2025.12', role:'l', cover:'dujie', cv:'dujie', parts:[{clips:['dujie','dujie_s1','dujie_s2','dujie_s3','dujie_s4','dujie_s5'], ph:['dujie', P(1,4)]}]},
+  {name:'天空之城－合壹', date:'2025.03', role:'l', cover:'tiankong', cv:'tiankong', parts:[{clips:['tiankong','tiankong_s1','tiankong_s2','tiankong_s3','tiankong_s4'], ph:['tiankong', P(1,4)]}]},
+  {name:'No Faith 系列', date:'2023–2024', role:'l', cover:'nofaith1', cv:'nofaith4_b', feat:true, badge:'共 5 場', parts:[
+    {label:'No Faith 4', date:'2024.11.30', clips:['nofaith4','nofaith4_b','nofaith4_c','nofaith4_s2','nofaith4_s3','nofaith4_s4','nofaith4_s5','nofaith4_s6'], ph:['nofaith4', P(1,8)]},
+    {label:'No Faith 3', date:'2024.05.25', clips:['nofaith3'], ph:['nofaith3', P(1,2)]},
+    {label:'No Faith 2', date:'2023.09', clips:['nofaith2','nofaith2_b','nofaith2_pv','nofaith2_s1','nofaith2_s2'], ph:['nofaith2', P(1,3)]},
+    {label:'No Faith', date:'2023.05.13', clips:['nofaith1','nofaith1_b','nofaith1_pv','nofaith1_s1','nofaith1_s3','nofaith1_s4','nofaith1_s5'], ph:['nofaith1', [1,2,3,4,8,9,10,11,12,13,14]]},
+    {label:'西門工作室 × No Faith', date:'2023.04', clips:['ximen','ximen_b','ximen_s1','ximen_s2','ximen_s3','ximen_s4','ximen_s5'], ph:['ximen', P(1,8)]},
+  ]},
+  {name:'KUMATRIBE', date:'2024.11', role:'l', cover:'kumatribe', cv:'kumatribe', parts:[{clips:['kumatribe','kumatribe_s1','kumatribe_s2','kumatribe_s3','kumatribe_s4'], ph:['kumatribe', P(1,3)]}]},
+  {name:'GUG 再質', date:'2024.10', role:'l', cover:'gug', cv:'gug', parts:[{clips:['gug','gug_s1','gug_s2','gug_s3','gug_s5'], ph:['gug', P(1,3)]}]},
+  {name:'嗨島', date:'2024.09', role:'l', cover:'haidao', cv:'haidao', parts:[{clips:['haidao','haidao_s2','haidao_s3','haidao_s4'], ph:['haidao', P(1,4)]}]},
+  {name:'Grave Fun', date:'2024.06', role:'l', cover:'gravefun', cv:'gravefun', parts:[{clips:['gravefun','gravefun_s1','gravefun_s2','gravefun_s3','gravefun_s4','gravefun_s5'], ph:['gravefun', P(1,4)]}]},
+  {name:'洞穴跨年 2024', date:'2023.12', role:'l', cover:'cave2024', cv:'cave2024', parts:[{clips:['cave2024','cave2024_s1'], ph:['cave2024', P(1,2)]}]},
+  {name:'Studio9 萬聖趴', date:'2023.10', role:'l', cover:'studio9', cv:'studio9', parts:[{clips:['studio9','studio9_s1','studio9_s2','studio9_s3','studio9_s4','studio9_s5'], ph:['studio9', P(1,1)]}]},
+  {name:'漂亮東西工作室開幕趴', date:'2023.05.27–28', role:'l', cover:'piaoliang', cv:'piaoliang', parts:[{clips:['piaoliang','piaoliang_s1','piaoliang_s2','piaoliang_s3','piaoliang_s4','piaoliang_s5'], ph:['piaoliang', P(1,1)]}]},
+  {name:'灰棚', date:'2022.12', role:'l', cover:'huipeng', cv:'huipeng', parts:[{clips:['huipeng','huipeng_s1','huipeng_s3','huipeng_s4','huipeng_s5'], ph:['huipeng', P(1,4)]}]},
+  {name:'歪兔哭 PIPE', date:'2022.12', role:'l', cover:'waitu', cv:'waitu', parts:[{clips:['waitu','waitu_s1'], ph:['waitu', P(1,3)]}]},
+  {name:'島國', date:'2020.12', role:'l', cover:'daoguo', cv:'daoguo', parts:[{clips:['daoguo','daoguo_s1','daoguo_s2'], ph:['daoguo', P(1,3)]}]},
+  {name:'公羊館　短片拍攝', date:'2020.04', role:'l', cover:'gongyang', cv:'gongyang', parts:[{clips:['gongyang','gongyang_s1'], ph:['gongyang', P(1,4)]}]},
+];
+let LANG = 'zh'; const ROLES = {zh:{sl:'音響＋燈光', l:'燈光', s:'音響'}, en:{sl:'Sound + Light', l:'Light', s:'Sound'}}; const ROLE = new Proxy({}, {get: (t, k) => ROLES[LANG][k]}); const BADGE = b => LANG === 'en' ? b.replace(/^共 (\d+) 場$/, '$1 shows') : b;
+const $ = id => document.getElementById(id);
+const grid = $('grid');
+function render(f){
+  grid.innerHTML = '';
+  const list = EVENTS.filter(e => f === 'all' || e.role === f);
+  $('count').textContent = list.length + (LANG === 'en' ? ' cards' : ' 張卡片');
+  for (const e of list){
+    const c = document.createElement('button'); c.className = 'card' + (e.feat ? ' feat' : ''); c.dataset.i = EVENTS.indexOf(e);
+    c.innerHTML = `<div class="cover"><img loading="lazy" src="media/${e.cover}.jpg" alt="${e.name}">${e.cv ? `<video muted loop playsinline preload="none" data-src="media/${e.cv}.mp4"></video><span class="pm"></span>` : ''}${e.badge ? `<span class="badge">${BADGE(e.badge)}</span>` : ''}</div>
+      <div class="info"><h2 title="${e.name}">${e.name}</h2><div class="meta"><span>${e.date}</span><span class="role ${e.role}">${ROLE[e.role]}</span></div></div>`;
+    grid.appendChild(c);
+  }
+  watchCovers();
+}
+// 封面短片：有滑鼠的裝置移上去才播；觸控裝置滑到畫面中間才播，一次只播一張。沒播的不載入。
+const canHover = window.matchMedia('(hover: hover)').matches; let io = null;
+function playCover(c, on){
+  const v = c.querySelector('.cover video'); if (!v) return;
+  if (on){ if (!v.src) v.src = v.dataset.src; c.classList.add('playing'); const p = v.play(); if (p) p.catch(() => c.classList.remove('playing')); }
+  else { v.pause(); c.classList.remove('playing'); }
+}
+function watchCovers(){
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const cards = [...grid.querySelectorAll('.card')];
+  if (canHover){ cards.forEach(c => { c.addEventListener('mouseenter', () => playCover(c, true)); c.addEventListener('mouseleave', () => playCover(c, false)); }); return; }
+  if (io) io.disconnect();
+  io = new IntersectionObserver(es => es.forEach(e => playCover(e.target, e.isIntersecting && !dlg.classList.contains('on'))), {rootMargin: '-35% 0px -35% 0px'});
+  cards.forEach(c => io.observe(c));
+}
+grid.addEventListener('click', ev => { const c = ev.target.closest('.card'); if (c) openDlg(+c.dataset.i); });
+$('bar').addEventListener('click', ev => {
+  if (!ev.target.dataset.f) return;
+  document.querySelectorAll('#bar button').forEach(b => b.classList.toggle('on', b === ev.target)); render(ev.target.dataset.f);
+});
+// 展開頁：上面是分頁（系列才有）、中間一個大畫面、下面一排縮圖（短片在前、照片在後）
+const dlg = $('dlg'), stage = $('stage'), strip = $('strip'); let cur = null, items = [], idx = 0; let soundOn = true;
+function openDlg(i){
+  cur = EVENTS[i]; $('dt').textContent = cur.name; $('dr').textContent = ROLE[cur.role]; $('dr').className = 'role ' + cur.role;
+  $('tabs').innerHTML = cur.parts.length > 1 ? cur.parts.map((p, k) => `<button data-k="${k}">${p.label}</button>`).join('') : '';
+  grid.querySelectorAll('.card.playing').forEach(c => playCover(c, false)); dlg.classList.add('on'); document.body.classList.add('lock'); dlg.scrollTop = 0; setPart(0);
+}
+function setPart(k){
+  const p = cur.parts[k]; $('dd').textContent = p.date ? (p.label + '　' + p.date) : cur.date;
+  document.querySelectorAll('#tabs button').forEach((b, j) => b.classList.toggle('on', j === k));
+  items = p.clips.map(c => ({v: c})).concat(p.ph[1].map(n => ({p: p.ph[0] + '_' + n})));
+  strip.innerHTML = items.map((it, j) => `<button data-j="${j}" class="${it.v ? 'v' : ''}" aria-label="${it.v ? '短片' : '照片'} ${j + 1}"><img loading="lazy" src="media/${it.v || it.p}.jpg" alt=""></button>`).join('');
+  show(0);
+}
+function show(j){
+  idx = (j + items.length) % items.length; const it = items[idx];
+  stage.querySelectorAll('video,img').forEach(x => x.remove());
+  let el;
+  if (it.v){ el = document.createElement('video'); el.src = 'media/' + it.v + '.mp4'; el.poster = 'media/' + it.v + '.jpg'; el.controls = true; el.loop = true; el.playsInline = true; el.muted = !soundOn; /* 預設有聲音；使用者關過一次，之後的影片都靜音，再打開就又都有聲音 */ el.addEventListener('volumechange', () => { if (el._sys) { el._sys = false; return; } soundOn = !el.muted; }); }
+  else { el = document.createElement('img'); el.src = 'media/' + it.p + '.jpg'; el.alt = cur.name; }
+  stage.insertBefore(el, stage.firstChild);
+  if (it.v){ const pr = el.play(); if (pr) pr.catch(() => { if (!el.muted){ el._sys = true; el.muted = true; el.play().catch(() => {}); } }); /* 瀏覽器擋有聲自動播時，先靜音播放、不改使用者的選擇 */ }
+  strip.querySelectorAll('button').forEach((b, k) => { b.classList.toggle('on', k === idx); if (k === idx) b.scrollIntoView({block:'nearest', inline:'nearest'}); });
+  const one = items.length < 2; $('dp').style.display = $('dn').style.display = one ? 'none' : '';
+}
+function closeDlg(){ stage.querySelectorAll('video,img').forEach(x => x.remove()); dlg.classList.remove('on'); document.body.classList.remove('lock'); }
+$('tabs').addEventListener('click', ev => { if (ev.target.dataset.k) setPart(+ev.target.dataset.k); });
+strip.addEventListener('click', ev => { const b = ev.target.closest('button'); if (b) show(+b.dataset.j); });
+$('dp').addEventListener('click', () => show(idx - 1)); $('dn').addEventListener('click', () => show(idx + 1)); $('dx').addEventListener('click', closeDlg);
+dlg.addEventListener('click', ev => { if (ev.target === dlg) closeDlg(); });
+document.addEventListener('keydown', ev => { if (!dlg.classList.contains('on')) return; if (ev.key === 'Escape') closeDlg(); if (ev.key === 'ArrowLeft') show(idx - 1); if (ev.key === 'ArrowRight') show(idx + 1); });
+render('all');
+// 首屏：一打開是全黑，煙霧慢慢聚成 LOGO 和字（7 秒），播一次停在最後一格。直式螢幕用直式影片。
+// 只有使用者設定「減少動態效果」或影片不能自動播放時，才直接顯示最後一格的靜態圖。
+(function(){
+  const v = $('hero'), p = window.matchMedia('(max-aspect-ratio: 3/4)').matches, t = p ? 'p' : 'l';
+  if (p) v.parentNode.classList.add('p');
+  const still = () => { v.removeAttribute('src'); v.poster = 'media/hero_' + t + '.jpg'; v.load(); };
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return still();
+  v.src = 'media/hero_' + t + '.mp4';
+  const pr = v.play(); if (pr) pr.catch(still);
+})();
+if (location.hash.startsWith('#open=')) openDlg(+location.hash.slice(6));   // 測試用：網址加 #open=3 直接打開第 4 張卡片
+</script>
+<script>
+/* v9：捲動淡入、背景輕微視差、背景影片進畫面才播、頂端列變色。使用者設定「減少動態效果」時全部關掉。 */
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches, top9 = document.getElementById('top');
+  if (reduce || !('IntersectionObserver' in window)) document.documentElement.classList.add('norv');
+  else { var io9 = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('on'); io9.unobserve(e.target); } }); }, {rootMargin: '0px 0px -12% 0px'}); document.querySelectorAll('.rv').forEach(function(x){ io9.observe(x); }); }
+  var pxs = [].slice.call(document.querySelectorAll('.px')), tick = false;
+  function onScroll(){ tick = false; top9.classList.toggle('solid', window.scrollY > window.innerHeight * 0.45); if (reduce) return;
+    pxs.forEach(function(b){ var r = b.parentNode.getBoundingClientRect(); if (r.bottom < 0 || r.top > window.innerHeight) return; b.style.transform = 'translate3d(0,' + ((r.top + r.height / 2 - window.innerHeight / 2) * -0.06).toFixed(1) + 'px,0)'; }); }
+  window.addEventListener('scroll', function(){ if (!tick){ tick = true; requestAnimationFrame(onScroll); } }, {passive: true}); onScroll();
+  if (!reduce && 'IntersectionObserver' in window){ var iov = new IntersectionObserver(function(es){ es.forEach(function(e){ var v = e.target; if (e.isIntersecting){ if (!v.src) v.src = v.dataset.bgv; var p = v.play(); if (p) p.catch(function(){}); } else v.pause(); }); }, {threshold: 0.15}); document.querySelectorAll('video[data-bgv]').forEach(function(v){ iov.observe(v); }); }
+})();
+</script>
+<script>
+/* v13：中英切換。預設看瀏覽器語言（不是 zh 開頭就英文）；按過就記在 localStorage；網址加 ?lang=en 或 ?lang=zh 可以指定。 */
+(function(){
+  var META = {zh: ['鋰烯惡魔 LITHIUM SOUNDSYSTEM｜鏡面音響・音響出租｜LICO 里子', '鋰烯惡魔 LITHIUM SOUNDSYSTEM：台灣地下電子音樂現場自己設計、自己做、自己操作的鏡面音響系統。'], en: ['LITHIUM SOUNDSYSTEM | LICO', "LITHIUM SOUNDSYSTEM: a mirror-clad soundsystem tower for Taiwan's underground electronic music. Designed, built and operated by one person."]};
+  function setLang(l, save){
+    LANG = l; document.documentElement.lang = l === 'en' ? 'en' : 'zh-Hant';
+    document.querySelectorAll('[data-en]').forEach(function(e){ if (e.dataset.zh === undefined) e.dataset.zh = e.innerHTML; e.innerHTML = l === 'en' ? e.dataset.en : e.dataset.zh; });
+    document.title = META[l][0]; document.querySelector('meta[name=description]').content = META[l][1];
+    document.querySelectorAll('.lang button').forEach(function(b){ b.classList.toggle('on', b.dataset.lang === l); b.setAttribute('aria-pressed', b.dataset.lang === l); });
+    var on = document.querySelector('#bar button.on'); render(on ? on.dataset.f : 'all');
+    if (save){ try { localStorage.setItem('ls_lang', l); } catch (e) {} }
+  }
+  var q = new URLSearchParams(location.search).get('lang'), saved = null; try { saved = localStorage.getItem('ls_lang'); } catch (e) {}
+  var first = (q === 'en' || q === 'zh') ? q : (saved === 'en' || saved === 'zh') ? saved : ((/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent) || /^zh/i.test(navigator.language || 'zh')) ? 'zh' : 'en'); /* 搜尋引擎爬蟲一律先看中文版，英文版用 ?lang=en */
+  document.querySelectorAll('.lang button').forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.lang, true); }); });
+  setLang(first, false);
+})();
+</script>
+<script>
+/* v14：詢價對話框。FORM_KEY 填 Web3Forms 的 access key 就直接寄到信箱；留空時改成開 Gmail 寫信頁。 */
+(function(){
+  var FORM_KEY = '';
+  var TO = 'lilicoco.studiotw@gmail.com', dlg = document.getElementById('qdlg'), form = document.getElementById('qform'), msg = document.getElementById('qmsg'), send = document.getElementById('qsend'), note = document.getElementById('qnote'), last = null;
+  var TX = {zh: {send: '送出', gmail: '用 Gmail 寄出', need: '請留一個聯絡方式（Email、電話或 IG）。', sending: '寄送中…', ok: '已送出，我會盡快回覆。', fail: '沒有送出去，請再試一次，或直接寄信到 ' + TO + '。', opened: '已打開 Gmail 寫信頁，請在那邊按「傳送」。沒有跳出來的話，請直接寄到 ' + TO + '。', noteKey: '送出後會寄到 ' + TO, noteGmail: '會開啟 Gmail 並帶入你填的內容，寄到 ' + TO, subj: '詢價', L: ['姓名', '聯絡方式', '類型', '日期', '地點', '人數規模', '內容']},
+            en: {send: 'Send', gmail: 'Send with Gmail', need: 'Please leave one way to reach you (email, phone or IG).', sending: 'Sending…', ok: 'Sent. I will get back to you soon.', fail: 'It did not go through. Please try again, or email ' + TO + ' directly.', opened: 'Gmail opened in a new tab. Press Send there. If nothing opened, email ' + TO + ' directly.', noteKey: 'Your message goes to ' + TO, noteGmail: 'Opens Gmail with your answers filled in, addressed to ' + TO, subj: 'Enquiry', L: ['Name', 'Contact', 'Type', 'Date', 'Location', 'Crowd size', 'Message']}};
+  function lang(){ return document.documentElement.lang === 'en' ? 'en' : 'zh'; }
+  function paint(){ var t = TX[lang()]; send.textContent = FORM_KEY ? t.send : t.gmail; note.textContent = FORM_KEY ? t.noteKey : t.noteGmail; }
+  function say(k, cls){ msg.textContent = k ? TX[lang()][k] : ''; msg.className = 'qmsg' + (cls ? ' ' + cls : ''); }
+  function open(type){ last = document.activeElement; if (type) form.elements.type.value = type; say(''); paint(); dlg.classList.add('on'); document.body.classList.add('lock'); dlg.scrollTop = 0; }
+  function close(){ dlg.classList.remove('on'); if (!document.getElementById('dlg').classList.contains('on')) document.body.classList.remove('lock'); if (last && last.focus) last.focus(); }
+  function data(){ var e = form.elements, o = e.type.options[e.type.selectedIndex]; return [e.name.value.trim(), e.contact.value.trim(), o.getAttribute(lang() === 'en' ? 'data-en-v' : 'data-zh-v'), e.date.value.trim(), e.place.value.trim(), e.size.value.trim(), e.msg.value.trim()]; }
+  function body(v){ var t = TX[lang()]; return t.L.map(function(l, i){ return l + (lang() === 'en' ? ': ' : '：') + (i === 6 ? '\n' : '') + (v[i] || '-'); }).join('\n'); }
+  document.addEventListener('click', function(ev){ var a = ev.target.closest('[data-quote]'); if (a){ ev.preventDefault(); open(a.dataset.quote); } });
+  document.getElementById('qx').addEventListener('click', close);
+  dlg.addEventListener('click', function(ev){ if (ev.target === dlg) close(); });
+  document.addEventListener('keydown', function(ev){ if (ev.key === 'Escape' && dlg.classList.contains('on')) close(); });
+  form.addEventListener('focusin', function(ev){ var el = ev.target; if (/INPUT|TEXTAREA|SELECT/.test(el.tagName)) setTimeout(function(){ el.scrollIntoView({block: 'center', behavior: 'smooth'}); }, 250); });
+  document.querySelectorAll('.lang button').forEach(function(b){ b.addEventListener('click', function(){ setTimeout(paint, 0); }); });
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault(); var v = data(), c = form.elements.contact; c.classList.toggle('bad', !v[1]);
+    if (!v[1]){ say('need', 'err'); c.focus(); return; }
+    var subject = 'LITHIUM SOUNDSYSTEM ' + TX[lang()].subj + (lang() === 'en' ? ': ' : '｜') + v[2] + (v[0] ? (lang() === 'en' ? ' / ' : '／') + v[0] : '');
+    if (!FORM_KEY){ window.open('https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(TO) + '&su=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body(v)), '_blank', 'noopener'); say('opened', 'ok'); return; }
+    send.disabled = true; say('sending');
+    fetch('https://api.web3forms.com/submit', {method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/json'}, body: JSON.stringify({access_key: FORM_KEY, subject: subject, from_name: 'LITHIUM SOUNDSYSTEM website', name: v[0] || '-', contact: v[1], type: v[2], date: v[3], location: v[4], crowd_size: v[5], message: v[6]})})
+      .then(function(r){ return r.json().then(function(j){ if (!r.ok || !j.success) throw new Error('fail'); }); })
+      .then(function(){ say('ok', 'ok'); form.reset(); })
+      .catch(function(){ say('fail', 'err'); })
+      .then(function(){ send.disabled = false; });
+  });
+  form.elements.contact.addEventListener('input', function(){ if (this.value.trim()){ this.classList.remove('bad'); if (msg.classList.contains('err')) say(''); } });
+  paint();
+})();
+</script>
+</body>
+</html>

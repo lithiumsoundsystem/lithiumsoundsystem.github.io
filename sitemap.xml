@@ -1,7 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://lithiumsoundsystem.github.io/</loc><lastmod>2026-12-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lithiumsoundsystem.github.io/?lang=zh"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lithiumsoundsystem.github.io/?lang=en"/>
-  </url>
+  <url><loc>https://lithiumsoundsystem.github.io/</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lithiumsoundsystem.github.io/?lang=zh"/><xhtml:link rel="alternate" hreflang="en" href="https://lithiumsoundsystem.github.io/?lang=en"/></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/yaming/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/d-day/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/liyami/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/brkfst-launch/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/urban-legend-2/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/dujie/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/tiankong/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/no-faith/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/kumatribe/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/gug/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/haidao/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/grave-fun/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/cave-2024/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/studio9-halloween/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/piaoliang/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/huipeng/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/waitu-pipe/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/daoguo/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://lithiumsoundsystem.github.io/works/gongyang/</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>

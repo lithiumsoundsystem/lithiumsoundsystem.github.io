@@ -23,50 +23,66 @@ ul{margin:6px 0;padding-left:20px}.photos{display:grid;grid-template-columns:rep
 footer{margin:56px 0 30px;color:var(--dim);font-size:13px}
 .top{position:fixed;left:0;right:0;top:0;z-index:10;height:52px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:0 22px;background:rgba(4,5,7,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08);font-size:12.5px;letter-spacing:.2em}
 .top a{color:#c8d0dc;text-decoration:none;white-space:nowrap}.top a:hover,.top a.on{color:#fff}.top a.on{border-bottom:1px solid var(--gold);padding-bottom:3px}
-.top .brand{color:#fff;letter-spacing:.34em}.top nav{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}
+.top .brand{color:#fff;letter-spacing:.34em}.top .right{display:flex;align-items:center;gap:22px;min-width:0}.lang{display:flex;align-items:center;gap:4px;color:#6f7a8d}.lang button{background:none;border:0;padding:6px 2px;color:#8f9bb0;cursor:pointer;font-size:12.5px;letter-spacing:.08em;font-family:inherit}.lang button.on{color:#fff}.top nav{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}
 body{padding-top:52px}
 @media(max-width:820px){.top{font-size:11.5px;letter-spacing:.1em;gap:12px;padding:0 14px}.top nav{gap:14px}.top .brand{letter-spacing:.18em}}
-@media(max-width:520px){.top .brand{display:none}.top{justify-content:center}}
+@media(max-width:520px){.top .brand{display:none}.top{justify-content:center}.top .right{gap:10px}.top nav{gap:10px}}
 </style></head><body>
-<div class="top"><a class="brand" href="/">LITHIUM SOUNDSYSTEM</a><nav aria-label="網站導覽"><a href="/">首頁</a><a href="/#system">系統</a><a href="/#service">服務</a><a class="on" href="/rental/">出租規格</a><a href="/#works">作品</a><a href="/#contact">聯絡</a></nav></div>
+<div class="top"><a class="brand" href="/">LITHIUM SOUNDSYSTEM</a><div class="right"><nav aria-label="網站導覽"><a href="/" data-en="Home">首頁</a><a href="/#system" data-en="System">系統</a><a href="/#service" data-en="Service">服務</a><a class="on" href="/rental/" data-en="Rental">出租規格</a><a href="/#works" data-en="Works">作品</a><a href="/#contact" data-en="Contact">聯絡</a></nav><div class="lang" role="group" aria-label="語言 Language"><button type="button" data-lang="zh">中</button><span>/</span><button type="button" data-lang="en">EN</button></div></div></div>
 
-<header class="hero"><div class="w"><div class="k">RENTAL SPEC</div><h1>鋰烯惡魔 出租規格</h1>
-<p class="lead">四音路鏡面派對音響，LICO 里子本人到場音控。地下派對、rave、品牌派對、春酒 after party、酒吧包場、展演都可以。</p></div></header>
+<header class="hero"><div class="w"><div class="k">RENTAL SPEC</div><h1 data-en="LITHIUM SOUNDSYSTEM Rental">鋰烯惡魔 出租規格</h1>
+<p class="lead" data-en="A four-way mirror-clad party soundsystem, run on site by LICO in person. Underground parties, raves, brand events, after parties, bar takeovers and showcases.">四音路鏡面派對音響，LICO 里子本人到場音控。地下派對、rave、品牌派對、春酒 after party、酒吧包場、展演都可以。</p></div></header>
 <main class="w">
-<h2>方案</h2>
+<h2 data-en="Rates">方案</h2>
 <div class="grid g3">
-<div class="card"><b>北部</b><div class="price">NT$25,000</div><div class="dim">整組音響＋DJ 監聽＋運送＋進撤場＋現場音控（里子本人）</div></div>
-<div class="card"><b>中南部</b><div class="price">NT$35,000 起</div><div class="dim">含貨車來回運輸；過夜或多天另計住宿</div></div>
-<div class="card"><b>加燈光</b><div class="price" style="font-size:22px">依內容報價</div><div class="dim">纏繞燈條、TouchDesigner 聲光互動，跟著音樂即時變化</div></div>
+<div class="card"><b data-en="Northern Taiwan">北部</b><div class="price">NT$25,000</div><div class="dim" data-en="Full system + DJ monitor + transport + load-in/out + live sound by LICO">整組音響＋DJ 監聽＋運送＋進撤場＋現場音控（里子本人）</div></div>
+<div class="card"><b data-en="Central &amp;amp; Southern Taiwan">中南部</b><div class="price" data-en="From NT$35,000">NT$35,000 起</div><div class="dim" data-en="Truck transport both ways included; overnight or multi-day adds lodging">含貨車來回運輸；過夜或多天另計住宿</div></div>
+<div class="card"><b data-en="Add lighting">加燈光</b><div class="price" style="font-size:22px" data-en="Quoted per project">依內容報價</div><div class="dim" data-en="Wrapped light lines and TouchDesigner sound-reactive light that moves with the music">纏繞燈條、TouchDesigner 聲光互動，跟著音樂即時變化</div></div>
 </div>
-<p class="dim">活動公司、音響燈光公司旺季設備或人手不夠，歡迎轉包，可以配合您的報價與流程。</p>
+<p class="dim" data-en="Event and AV companies short on gear or crew in peak season are welcome to subcontract; we work within your quote and run sheet.">活動公司、音響燈光公司旺季設備或人手不夠，歡迎轉包，可以配合您的報價與流程。</p>
 
-<h2>系統</h2>
+<h2 data-en="System">系統</h2>
 <table>
-<tr><th>高音・鋰</th><td>BMS 4550 壓縮驅動 ×2，1.2 kHz 以上，氣壓懸臂可依場地調角度</td></tr>
-<tr><th>中音・烯</th><td>12 吋號角 ×2（18 Sound 12NMB420），250 Hz–1.2 kHz</td></tr>
-<tr><th>kick・惡</th><td>15 吋「三叉戟」號角（B&amp;C 15DS115），90–250 Hz</td></tr>
-<tr><th>超低音・魔</th><td>21 吋 FaitalPRO 21XL3000，W 箱，30–90 Hz</td></tr>
-<tr><th>DJ 監聽</th><td>JBL EON615 ×1，放 DJ 台旁（booth monitor），已含在出租內</td></tr>
-<tr><th>DJ 器材（另計）</th><td>Pioneer XDJ-1000MK2 ×2＋Denon X1850 混音器，跟音響一起租 <b style="color:var(--gold)">NT$4,000</b>；單獨租 <b style="color:var(--gold)">NT$6,000</b>（含運，限北部）</td></tr>
-<tr><th>擴大機</th><td>Admark AD20（低音、kick）＋Unika UD-064D（中高音），數位分頻與限幅</td></tr>
-<tr><th>適合音樂</th><td>bass music、techno、hard trance，也可以一般 DJ 與人聲</td></tr>
+<tr><th data-en="High">高音・鋰</th><td data-en="BMS 4550 compression drivers ×2, above 1.2 kHz, on gas-strut arms aimed to the room">BMS 4550 壓縮驅動 ×2，1.2 kHz 以上，氣壓懸臂可依場地調角度</td></tr>
+<tr><th data-en="Mid">中音・烯</th><td data-en="12-inch horns ×2 (18 Sound 12NMB420), 250 Hz–1.2 kHz">12 吋號角 ×2（18 Sound 12NMB420），250 Hz–1.2 kHz</td></tr>
+<tr><th data-en="Kick">kick・惡</th><td data-en="15-inch “Trident” horn (B&amp;amp;C 15DS115), 90–250 Hz">15 吋「三叉戟」號角（B&amp;C 15DS115），90–250 Hz</td></tr>
+<tr><th data-en="Sub">超低音・魔</th><td data-en="21-inch FaitalPRO 21XL3000 in a W-bin, 30–90 Hz">21 吋 FaitalPRO 21XL3000，W 箱，30–90 Hz</td></tr>
+<tr><th data-en="DJ monitor">DJ 監聽</th><td data-en="JBL EON615 ×1 as booth monitor, included">JBL EON615 ×1，放 DJ 台旁（booth monitor），已含在出租內</td></tr>
+<tr><th data-en="DJ gear (extra)">DJ 器材（另計）</th><td data-en="Pioneer XDJ-1000MK2 ×2 + Denon X1850 mixer: &lt;b style=&quot;color:var(--gold)&quot;&gt;NT$4,000&lt;/b&gt; with the soundsystem; &lt;b style=&quot;color:var(--gold)&quot;&gt;NT$6,000&lt;/b&gt; on its own (delivery included, northern Taiwan only)">Pioneer XDJ-1000MK2 ×2＋Denon X1850 混音器，跟音響一起租 <b style="color:var(--gold)">NT$4,000</b>；單獨租 <b style="color:var(--gold)">NT$6,000</b>（含運，限北部）</td></tr>
+<tr><th data-en="Amps">擴大機</th><td data-en="Admark AD20 (sub, kick) + Unika UD-064D (mid, high), digital crossover and limiters">Admark AD20（低音、kick）＋Unika UD-064D（中高音），數位分頻與限幅</td></tr>
+<tr><th data-en="Music">適合音樂</th><td data-en="Bass music, techno, hard trance; regular DJ sets and vocals too">bass music、techno、hard trance，也可以一般 DJ 與人聲</td></tr>
 </table>
 
-<h2>場地需要準備</h2>
+<h2 data-en="What the venue needs">場地需要準備</h2>
 <div class="grid g2">
-<div class="card"><b>電力</b><ul><li>全開約 3.5 kW</li><li>110V：需要 2–3 個獨立迴路</li><li>或 220V 單相約 16A 一迴路</li><li>沒有電可以加租發電機（另計）</li></ul></div>
-<div class="card"><b>進場</b><ul><li>卸貨點到舞台的路線（樓梯、電梯尺寸先告知）</li><li>架設與試音時間，開場前需預留</li><li>DJ 器材可用場地或 DJ 自己的，也可以加租我們的整套（跟音響一起 NT$4,000）</li></ul></div>
+<div class="card"><b data-en="Power">電力</b><ul><li data-en="About 3.5 kW at full power">全開約 3.5 kW</li><li data-en="110 V: 2–3 separate circuits">110V：需要 2–3 個獨立迴路</li><li data-en="Or one 220 V single-phase circuit, about 16 A">或 220V 單相約 16A 一迴路</li><li data-en="No power? Generator hire available (extra)">沒有電可以加租發電機（另計）</li></ul></div>
+<div class="card"><b data-en="Load-in">進場</b><ul><li data-en="Route from unloading to stage (tell us about stairs and lift size)">卸貨點到舞台的路線（樓梯、電梯尺寸先告知）</li><li data-en="Time for setup and soundcheck before doors">架設與試音時間，開場前需預留</li><li data-en="Use the venue&#x27;s or the DJ&#x27;s own gear, or add our full DJ set (NT$4,000 with the soundsystem)">DJ 器材可用場地或 DJ 自己的，也可以加租我們的整套（跟音響一起 NT$4,000）</li></ul></div>
 </div>
 
-<h2>做過的場</h2>
-<p class="dim">亞冥・D-DAY・BRKFST LAUNCH（南港暈洞中心）・Urban Legend 2.0・渡界・天空之城－合壹・No Faith 系列・KUMATRIBE・GUG 再質・嗨島・Grave Fun・洞穴跨年 2024・Studio9 萬聖趴・漂亮東西工作室開幕趴・灰棚・歪兔哭 PIPE・島國 等</p>
+<h2 data-en="Past shows">做過的場</h2>
+<p class="dim">亞冥・D-DAY・BRKFST LAUNCH（南港暈洞中心）・Urban Legend 2.0・渡界・天空之城－合壹・No Faith 系列・KUMATRIBE・GUG 再質・嗨島・Grave Fun・洞穴跨年 2024・Studio9 萬聖趴・漂亮東西工作室開幕趴・灰棚・歪兔哭 PIPE・島國 <span data-en="and more">等</span></p>
 <div class="photos"><img src="../media/dday_5.jpg" alt="D-DAY 現場" loading="lazy"><img src="../media/daoguo_1.jpg" alt="島國 現場" loading="lazy"><img src="../media/dujie_1.jpg" alt="渡界 現場" loading="lazy"><img src="../media/cave2024_1.jpg" alt="洞穴跨年 2024" loading="lazy"></div>
 
-<h2>詢價</h2>
-<p>告訴我日期、地點、人數和活動內容，看過後回覆報價。</p>
-<a class="cta" href="https://www.instagram.com/lithium.soundsystem/">IG 私訊 @lithium.soundsystem</a><a class="cta o" href="tel:0963243166">電話 0963-243-166</a><a class="cta o" href="mailto:lilicoco.studiotw@gmail.com">Email</a>
-<p class="dim" style="margin-top:20px"><a href="/">← 回鋰烯惡魔首頁</a></p>
+<h2 data-en="Get a quote">詢價</h2>
+<p data-en="Send the date, place, headcount and what the event is, and we will reply with a quote.">告訴我日期、地點、人數和活動內容，看過後回覆報價。</p>
+<a class="cta" href="https://www.instagram.com/lithium.soundsystem/" data-en="DM on Instagram @lithium.soundsystem">IG 私訊 @lithium.soundsystem</a><a class="cta o" href="tel:0963243166" data-en="Call +886 963-243-166">電話 0963-243-166</a><a class="cta o" href="mailto:lilicoco.studiotw@gmail.com">Email</a>
+<p class="dim" style="margin-top:20px"><a href="/" data-en="← Back to LITHIUM SOUNDSYSTEM">← 回鋰烯惡魔首頁</a></p>
 </main>
 <footer class="w">LITHIUM SOUNDSYSTEM・LICO 里子・<a href="https://lilicocostudio.github.io/">LILICOCO</a></footer>
+<script>
+(function(){
+  var META={zh:['出租規格｜鋰烯惡魔 LITHIUM SOUNDSYSTEM','鋰烯惡魔 LITHIUM SOUNDSYSTEM 派對音響出租規格：四音路鏡面音響、LICO 里子本人音控、電力需求、適合場合與報價方式。'],en:['Rental | LITHIUM SOUNDSYSTEM','LITHIUM SOUNDSYSTEM rental: four-way mirror-clad party soundsystem with live sound by LICO, power needs, rates and past shows in Taiwan.']};
+  function setLang(l,save){
+    document.documentElement.lang=l==='en'?'en':'zh-Hant';
+    document.querySelectorAll('[data-en]').forEach(function(e){ if(e.dataset.zh===undefined) e.dataset.zh=e.innerHTML; e.innerHTML=l==='en'?e.dataset.en:e.dataset.zh; });
+    document.title=META[l][0]; document.querySelector('meta[name=description]').content=META[l][1];
+    document.querySelectorAll('.lang button').forEach(function(b){ b.classList.toggle('on',b.dataset.lang===l); b.setAttribute('aria-pressed',b.dataset.lang===l); });
+    if(save){ try{ localStorage.setItem('ls_lang',l); }catch(e){} }
+  }
+  var q=new URLSearchParams(location.search).get('lang'),saved=null; try{ saved=localStorage.getItem('ls_lang'); }catch(e){}
+  var first=(q==='en'||q==='zh')?q:(saved==='en'||saved==='zh')?saved:(/^zh/i.test(navigator.language||'zh')?'zh':'en');
+  setLang(first,false);
+  document.querySelectorAll('.lang button').forEach(function(b){ b.addEventListener('click',function(){ setLang(b.dataset.lang,true); }); });
+})();
+</script>
 </body></html>
